@@ -6,8 +6,8 @@ technologies:
   - Thermodynamic property tables
   - Vapor-compression cycle analysis
 featured: true
-image: /assets/images/thermo/IMG_0883.jpg
-imagealt: "Handwritten operating pressure calculations for the automotive A/C redesign"
+image: "/assets/images/thermo/Automotive AC refrigerant conversion.png"
+imagealt: "Automotive A/C compressor on a workbench with a condenser behind it"
 ---
 
 ## Project overview
